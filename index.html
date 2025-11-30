@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dino Game</title>
+    <style>
+        body {
+            background: #f2f2f2;
+            margin: 0;
+            overflow: hidden;
+        }
+
+        canvas {
+            background: white;
+            display: block;
+            margin: auto;
+            border: 2px solid black;
+        }
+
+        /* Style tombol kontrol */
+        #controls {
+            position: fixed;
+            bottom: 20px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            z-index: 9999;
+        }
+
+        #controls button {
+            padding: 20px;
+            font-size: 22px;
+        }
+    </style>
+</head>
+
+<body>
+    
+    <canvas id="game" width="800" height="300"></canvas>
+
+    <!-- ✅ TOMBOL KONTROL (POSISI BENAR) -->
+    <div id="controls">
+        <button id="btnJump">Jump</button>
+        <button id="btnShoot">Shoot</button>
+    </div>
+
+    <!-- Script harus di paling bawah sebelum penutup body -->
+    <script src="game.js"></script>
+</body>
+</html>
